@@ -26,4 +26,4 @@ bash simple-interest.sh
 
 The script prompts for each input, then prints the simple interest.
 
-_Sample script for learning purpses. Do not use in production._
+_Sample script for learning purposes. Do not use in production._
